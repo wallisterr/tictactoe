@@ -1,0 +1,21 @@
+.grid{
+    display: grid;
+    gap: 2px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    width: clamp(3.5rem,28vw,15rem);
+    height: clamp(3.5rem,28vw,15rem);
+    background: black;
+    outline: 2px black solid;
+}
+.grid *{
+    padding: 7px;
+    background: white;
+}
+.resetButton{
+    background: rgba(127, 207, 239, 0.794);
+    outline: 1px solid black;
+    border-radius: 0.75rem;
+    border: none;
+    margin-bottom: 1rem;
+}
